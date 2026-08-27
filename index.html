@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Berita</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="browser-chrome">
+    <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+    <div class="addr">🔒 portal-berita.local</div>
+  </div>
+
+  <div class="search-shell">
+    <div class="search-box">
+      <span>🔎</span>
+      <input id="searchInput" type="text" placeholder="Cari berita di web...">
+      <button id="searchBtn">Cari</button>
+    </div>
+  </div>
+
+  <div class="feed-shell">
+    <div class="feed-header">
+      <div class="brand">Portal<span class="accent">Berita</span></div>
+      <div class="tabs" id="tabBar">
+        <button class="active" data-q="berita terkini Indonesia">Temukan</button>
+        <button data-q="olahraga">Olahraga</button>
+        <button data-q="ekonomi Indonesia">Ekonomi</button>
+        <button data-q="teknologi AI">Teknologi</button>
+        <button data-q="hiburan selebriti">Hiburan</button>
+      </div>
+    </div>
+
+    <div class="layout">
+      <div>
+        <div id="heroGrid" class="hero-grid"></div>
+        <div class="section-title"><span class="flame">🔥</span> <span id="gridTitle">Berita Untuk Anda</span></div>
+        <div id="cardGrid" class="card-grid"></div>
+        <div id="statusMsg" class="status-msg"></div>
+      </div>
+
+      <div class="sidebar">
+        <h3><span class="flame">🔥</span> Berita Teratas</h3>
+        <div id="sideList"></div>
+      </div>
+    </div>
+  </div>
+    <script src="script.js"></script>
+</body>
+</html>
